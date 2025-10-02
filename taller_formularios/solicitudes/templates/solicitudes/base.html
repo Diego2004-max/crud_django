@@ -1,0 +1,12 @@
+<html>  
+    <head>     
+        <meta charset="utf-8">     
+        <title>Solicitudes</title> 
+    </head> 
+    <body>     
+        <header>         
+            <a href="{% url 'solicitud_list' %}">Listado</a> |        
+             <a href="{% url 'solicitud_create' %}">Crear solicitud</a>    
+             </header>     <hr> {% block content %}{% endblock %} 
+    </body> 
+</html>

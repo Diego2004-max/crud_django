@@ -1,0 +1,11 @@
+{% extends 'solicitudes/base.html' %} {% block content %} 
+<h1>Solicitudes</h1> 
+<ul>     {% for s in solicitudes %}     
+    <li>         
+        <a href="{% url 'solicitud_detail' s.pk %}">{{ s.asunto }}</a>—{{ s.so licitante }} [         
+        <a href="{% url 'solicitud_update' s.pk %}">editar</a>] [         
+        <a href="{% url 'solicitud_delete' s.pk %}">eliminar</a>]     
+    </li>     {% empty %}     
+    <li>No hay solicitudes.</li>     
+    {% endfor %} 
+</ul> {% endblock %} 

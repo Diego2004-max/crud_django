@@ -1,0 +1,5 @@
+{% extends 'solicitudes/base.html' %} {% block content %} 
+<h1>Eliminar solicitud</h1> 
+<p>¿Confirma eliminar la solicitud "{{ solicitud.asunto }}" de {{ solicitud.solicitante }}?</p> <form method="post"> {% csrf_token %} <button type="submit">Sí, eliminar</button> 
+    <a href="{% url 'solicitud_detail' solicitud.pk %}">Cancelar</a> 
+</form> {% endblock %} 
